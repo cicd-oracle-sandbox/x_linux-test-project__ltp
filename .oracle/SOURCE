@@ -1,0 +1,4 @@
+upstream: https://github.com/linux-test-project/ltp
+commit: 010f77d7334cec1470713ecb32ae64cc361dd942
+license: GPL-2.0
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
